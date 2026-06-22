@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: StudyDeskImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 4666631834528478160
+  m_GuidHigh: 2099499728340884916
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 4691350154261863875
+      m_GuidHigh: 1755722489586386322
+    m_SerializedTextureGuid:
+      m_GuidLow: 6135031707122901471
+      m_GuidHigh: 3975063730451858747
+    m_Size: {x: 0.1, y: 0.10662252}
+    m_SpecifySize: 1
+    m_Name: laptop_image
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4984151076187172014
+      m_GuidHigh: 10837910403137895091
+    m_SerializedTextureGuid:
+      m_GuidLow: 16664651380294249501
+      m_GuidHigh: 6227637413930082938
+    m_Size: {x: 0.1, y: 0.1084922}
+    m_SpecifySize: 1
+    m_Name: book_image
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4679327629525563240
+      m_GuidHigh: 16937363291020382873
+    m_SerializedTextureGuid:
+      m_GuidLow: 7157347420663974217
+      m_GuidHigh: 3619250000865242520
+    m_Size: {x: 0.10248668, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: coffee_image
+    m_Texture: {fileID: 0}
